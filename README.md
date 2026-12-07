@@ -69,11 +69,11 @@ Storage & Security
 
 ## [💼](https://fonts.gstatic.com/s/e/notoemoji/17.0/1f4bc/32.png) Experience
 
-**Software Engineer - Part Software Group** *(Mar 2023 – Present)*
+**Senior Software Engineer - Part Software Group** *(Mar 2023 – Present)*
 
 > Developing backend services and full-stack applications using .NET, React, Next.js, and TypeScript. Working on software architecture, financial data systems, real-time communication, and database performance optimization. Experienced in designing APIs, working with PostgreSQL and TimescaleDB, and building distributed applications using Docker and Kubernetes.
 
-**Software Developer - Jarfovian** *(Oct 2017 – Mar 2023)*
+**Software Engineer - Zharfpouyan** *(Oct 2017 – Mar 2023)*
 
 > Started with C and C++ software development and later transitioned to backend engineering using C# and .NET Core. Developed a financial charting data platform, building REST APIs for financial market data, connected platform management, user management, and ACL-based authorization.
 
